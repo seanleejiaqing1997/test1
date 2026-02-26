@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Recipe Generator</title>
+</head>
+<body>
+    <h1>Recipe Generator</h1>
+    <form method="post">
+        <label for="content">Prompt:</label><br>
+        <textarea name="content" id="content" rows="5" cols="60">{{ content or '' }}</textarea><br>
+        <button type="submit">Generate</button>
+    </form>
+
+    {% if result %}
+    <h2>Result</h2>
+    <pre>{{ result }}</pre>
+    {% endif %}
+</body>
+</html>
